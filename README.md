@@ -1,4 +1,4 @@
-Hi, I'm Amith Varghese 👋
+  Amith Varghese 
 B.Tech Computer Science student (2029) | Aspiring game developer | Kerala, India
 I build websites, fix broken hardware, and learn by taking things apart. Currently looking for a software development internship (remote or in Kerala).
 ---
